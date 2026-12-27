@@ -11,6 +11,7 @@ COPY --from=build /out/app /app
 COPY licenses /usr/share/licenses/goodwe-aa55-local
 COPY --from=build /usr/local/go/LICENSE /usr/share/licenses/goodwe-aa55-local/go-toolchain-LICENSE.txt
 COPY --from=build /usr/local/go/PATENTS /usr/share/licenses/goodwe-aa55-local/go-toolchain-PATENTS.txt
+COPY LICENSE LICENSE_SCOPE.md NOTICE /licenses/thingspanel-first-party/
 USER 10001
 EXPOSE 9001 8080
 ENTRYPOINT ["/app"]
