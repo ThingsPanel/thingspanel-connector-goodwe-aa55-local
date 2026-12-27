@@ -1,0 +1,6 @@
+# P018 acceptance report (2026-12-28 CST)
+- Source/rights/dedup completed, three profiles, free read-only, no control.
+- `go test -race -count=1 -v ./...` seven tests PASS: CRC known vectors/strict corrupted/foreign length/address/function/magic/checksum; synthetic UDP acquisition DT, ES, ET with independent physical identity and changed serial; power/direction/scales, reserved ET grid register ignored, optional MPPT sentinels and SOC range; CIDR and fixed production UDP port, no broad scanning, same-peer concurrent query pacing; official SDK form/health/discovery/identity/pagination/command refusal; actual SDK mock platform binding/namespace/voucher credential isolation, corruption failure/offline/recovery, changed serial rejection, token rotation and unbind; actual loopback Mosquitto QoS1 with three model telemetry values and distinct online status. Synthetic data; no genuine hardware contacted or raw private device data reused.
+- `go vet ./...`, `go mod verify`, Linux AMD64/ARM64 static ELF builds PASS.
+- Official v1.4.10 actual independent platform install and complete three-model API acceptance: pending separate GitHub-hosted CI.
+- Physical device/firmware variants, field installation and formal marketplace release NOT validated. No image push/market submission in this source delivery.

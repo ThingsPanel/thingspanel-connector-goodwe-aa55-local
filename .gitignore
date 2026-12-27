@@ -1,0 +1,7 @@
+.DS_Store
+.env
+*.test
+/goodwe-aa55-local
+/coverage.out
+__pycache__/
+*.pyc

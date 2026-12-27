@@ -1,0 +1,81 @@
+{
+  "service_identifier": "goodwe-aa55-local",
+  "model": "GoodWe SDT/DT, ES/EM, ET/EH/BT/BH WiFi",
+  "telemetry": [
+    {
+      "data_identifier": "pv_power_w",
+      "data_name": "光伏功率",
+      "unit": "W",
+      "data_type": "Number",
+      "read_write_flag": "R",
+      "description": "Read-only GoodWe AA55 measurement"
+    },
+    {
+      "data_identifier": "pv_valid_channels",
+      "data_name": "有效MPPT数量",
+      "unit": "",
+      "data_type": "Number",
+      "read_write_flag": "R",
+      "description": "Read-only GoodWe AA55 measurement"
+    },
+    {
+      "data_identifier": "pv_energy_kwh",
+      "data_name": "累计光伏发电量",
+      "unit": "kWh",
+      "data_type": "Number",
+      "read_write_flag": "R",
+      "description": "Read-only GoodWe AA55 measurement"
+    },
+    {
+      "data_identifier": "grid_power_w",
+      "data_name": "净电网功率",
+      "unit": "W",
+      "data_type": "Number",
+      "read_write_flag": "R",
+      "description": "Read-only GoodWe AA55 measurement"
+    },
+    {
+      "data_identifier": "grid_import_energy_kwh",
+      "data_name": "累计进口电量",
+      "unit": "kWh",
+      "data_type": "Number",
+      "read_write_flag": "R",
+      "description": "Read-only GoodWe AA55 measurement"
+    },
+    {
+      "data_identifier": "battery_power_w",
+      "data_name": "电池功率",
+      "unit": "W",
+      "data_type": "Number",
+      "read_write_flag": "R",
+      "description": "Read-only GoodWe AA55 measurement"
+    },
+    {
+      "data_identifier": "battery_discharge_energy_kwh",
+      "data_name": "累计电池放电量",
+      "unit": "kWh",
+      "data_type": "Number",
+      "read_write_flag": "R",
+      "description": "Read-only GoodWe AA55 measurement"
+    },
+    {
+      "data_identifier": "battery_soc_pct",
+      "data_name": "电池SOC",
+      "unit": "%",
+      "data_type": "Number",
+      "read_write_flag": "R",
+      "description": "Read-only GoodWe AA55 measurement"
+    },
+    {
+      "data_identifier": "observed_at",
+      "data_name": "采集时间",
+      "unit": "",
+      "data_type": "String",
+      "read_write_flag": "R",
+      "description": "Read-only GoodWe AA55 measurement"
+    }
+  ],
+  "attributes": [],
+  "events": [],
+  "commands": []
+}
