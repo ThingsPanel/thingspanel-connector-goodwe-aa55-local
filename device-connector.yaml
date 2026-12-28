@@ -4,9 +4,9 @@ metadata:
   name: goodwe-aa55-local
   displayName: "GoodWe WiFi AA55 本地只读采集"
   connectorKey: goodwe-aa55-local
-  version: "1.0.0"
+  version: "1.0.1"
 spec:
-  image: registry.example.com/goodwe-aa55-local-connector:1.0.0
+  image: registry.example.com/goodwe-aa55-local-connector:1.0.1
   httpPort: 9001
   healthCheckPath: /health
   mqttTopicPrefix: "plugin/goodwe-aa55-local/"
@@ -17,7 +17,7 @@ spec:
   envVars:
     LOG_LEVEL: "info"
     SERVICE_SYNC_INTERVAL: "60s"
-    GOODWE_AA55_ALLOWED_CIDRS: "192.0.2.10/32"
+    GOODWE_AA55_ALLOWED_CIDRS: ""
   resources:
     cpuRequest: "100m"
     memoryRequest: "64Mi"
